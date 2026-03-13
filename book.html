@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Book</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <!--  <link rel="stylesheet" href="mystyle.css"> -->
+
+</head>
+
+<body>
+  <h2>Book a Service</h2>
+  <p>Ready to book our catering services? Fill out the form below and we'll get back to you as soon as possible.</p>
+  <br />
+  <form action="submit_form.php" method="post">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br /><br />
+
+    <label for="email">Email:</label><br />
+    <input type="email" id="email" name="email" required><br /><br />
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone"><br /><br />
+
+    <label for="event_type">Event Type:</label><br />
+    <select id="event_type" name="event_type">
+      <option value="">--Please choose an option--</option>
+      <option value="private_dinner">Private Dinner</option>
+      <option value="wedding">Wedding</option>
+      <option value="corporate_event">Corporate Event</option>
+      <option value="festival">Festival/Pop-up</option>
+      <option value="residency">Catering Residency</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="event_date">Event Date:</label><br />
+    <input type="date" id="event_date" name="event_date"><br /><br />
+
+    <label for="message">Additional Details:</label><br />
+    <textarea id="message" name="message" rows="4" cols="50"></textarea><br /><br />
+
+    <input type="submit" value="Submit">
+
+
+    <p><strong>Note:</strong> please allow up to 24 hours for a response.</p>
+
+    <hr>
+
+    <footer>
+      <address>
+        <ul>
+          <li><img src="email.png" alt="Email" width="20" height="20"><a href="mailto:info@diningwithdarek.com">Email:
+              info@diningwithdarek.com</a></li>
+          <li><img src="phone.png" alt="Phone" width="20" height="20"><a href="tel:01234567890">Phone: 01234 567890</a>
+          </li>
+          <li><img src="instagram.png" alt="Instagram" width="20" height="20"><a
+              href="https://www.instagram.com/diningwithdarek/" target="_blank">Instagram: @diningwithdarek</a></li>
+          <li><img src="facebook.png" alt="Facebook" width="20" height="20"><a
+              href="https://www.facebook.com/diningwithdarek/" target="_blank">Facebook: Dining with Darek</a></li>
+        </ul>
+      </address>
+      <small>Copyright &copy; 2026 Dining with Darek. All rights reserved.</small>
+    </footer>
+</body>
+
+
+</html>

@@ -1,0 +1,40 @@
+.logo {
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+}
+
+.mainlogo {
+  width: 60px; 
+  height: 60px;
+  margin-right:10px;
+}
+
+body {
+  font-family: 'Times New Roman', serif;
+  color: FloralWhite;
+  background-color: #000000;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+  overflow: hidden; 
+  border: 1px solid ##595959;
+  background-color: #696969;
+  display: flex; 
+  justify-content: center;    
+}
+
+ul li a {
+  display: block; 
+  color: FloralWhite; 
+  padding: 14px 16px; 
+  text-decoration: none; 
+}
+
+ul li a:hover {
+  background-color: #595959;
+}
+
